@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLP Membership Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #f9f9f9;
+    }
+    header, main, footer {
+      margin-bottom: 20px;
+    }
+    fieldset {
+      border: 1px solid #ccc;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    legend {
+      font-weight: bold;
+      font-size: 1.2em;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    input[type="submit"] {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+    input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #f2f2f2;
+    }
+    audio, video {
+      display: block;
+      margin: 20px 0;
+      width: 100%;
+    }
+    .error {
+      color: red;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PLP Membership Registration Form</h1>
+    <p>Welcome to our registration portal. Please fill out the form below to join our community.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Why Join Us?</h2>
+      <ul>
+        <li>Access exclusive content and resources.</li>
+        <li>Connect with a vibrant community.</li>
+        <li>Receive updates and event invitations.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Member Benefits</h2>
+      <table>
+        <tr>
+          <th>Benefit</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Newsletter</td>
+          <td>Monthly updates on community events and news.</td>
+        </tr>
+        <tr>
+          <td>Workshops</td>
+          <td>Access to free and discounted workshops.</td>
+        </tr>
+        <tr>
+          <td>Support</td>
+          <td>24/7 customer support for members.</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Community Highlights</h2>
+      <audio src="https://www.w3schools.com/html/horse.mp3" controls>
+        Your browser does not support the audio element.
+      </audio>
+      <video src="https://www.w3schools.com/html/mov_bbb.mp4" controls>
+        Your browser does not support the video element.
+      </video>
+    </section>
+
+    <section>
+      <h2>Registration Form</h2>
+      <form action="/submit" method="post" autocomplete="on" novalidate>
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="full-name">Full Name:</label>
+          <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required pattern="[A-Za-z\s]{2,50}" title="Name should contain letters and spaces only, 2-50 characters">
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required autocomplete="email">
+
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" pattern="[0-9]{10}" title="Phone number must be 10 digits" autocomplete="tel">
+
+          <label for="birthdate">Date of Birth:</label>
+          <input type="date" id="birthdate" name="birthdate" required max="2025-08-10" title="Select a valid date before today">
+        </fieldset>
+
+        <fieldset>
+          <legend>Account Details</legend>
+          <label for="username">Username:</label>
+          <input type="text" id="username" name="username" placeholder="Choose a username" required pattern="[A-Za-z0-9]{4,20}" title="Username must be 4-20 characters, letters and numbers only" autocomplete="username">
+
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required minlength="8" title="Password must be at least 8 characters" autocomplete="new-password">
+
+          <label for="membership">Membership Type:</label>
+          <select id="membership" name="membership" required>
+            <option value="" disabled selected>Select membership type</option>
+            <option value="basic">Basic</option>
+            <option value="premium">Premium</option>
+            <option value="vip">VIP</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferences</legend>
+          <label for="newsletter">Subscribe to Newsletter:</label>
+          <input type="checkbox" id="newsletter" name="newsletter" checked>
+
+          <label for="comments">Additional Comments:</label>
+          <textarea id="comments" name="comments" rows="4" placeholder="Any additional information" maxlength="500"></textarea>
+
+          <label for="referrer">How did you hear about us?</label>
+          <input type="text" id="referrer" name="referrer" value="Web search" readonly>
+        </fieldset>
+
+        <input type="submit" value="Register">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 PLP Community Portal. All rights reserved.</p>
+  </footer>
+</body>
+</html>
